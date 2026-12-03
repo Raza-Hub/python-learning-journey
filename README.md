@@ -7,6 +7,7 @@ My notes and practice code as I learn Python, one lecture at a time.
 | 1 | [Python Basics](python/lecture_01_python_basics.py) | Variables, data types, operators, type casting, user input |
 | 2 | [Strings and Conditionals](python/lecture_02_strings_and_conditionals.py) | Indexing, slicing, string methods, if / elif / else |
 | 3 | [Lists and Tuples](python/lecture_03_list_and_tuple.py) | Indexing, slicing, list methods, tuples, palindrome check |
+| 4 | [Dictionaries and Sets](python/lecture_04_dictionary_set.py) | Key-value pairs, nested dicts, get / update, sets, union / intersection |
 
 ## Run a lecture
 
