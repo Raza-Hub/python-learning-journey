@@ -9,6 +9,7 @@ My notes and practice code as I learn Python, one lecture at a time.
 | 3 | [Lists and Tuples](python/lecture_03_list_and_tuple.py) | Indexing, slicing, list methods, tuples, palindrome check |
 | 4 | [Dictionaries and Sets](python/lecture_04_dictionary_set.py) | Key-value pairs, nested dicts, get / update, sets, union / intersection |
 | 5 | [Loops](python/lecture_05_loops.py) | while, for, break / continue, for-else, range, sum and factorial |
+| 6 | [Functions and Recursion](python/lecture_06_function_recursion.py) | def, return, default parameters, built-in functions, recursion, factorial |
 
 ## Run a lecture
 
