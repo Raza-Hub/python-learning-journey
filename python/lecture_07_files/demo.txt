@@ -1,0 +1,2 @@
+Line 1: written in 'w' mode (the file is created or emptied first)
+Line 2: added in 'a' mode (appended to the end)

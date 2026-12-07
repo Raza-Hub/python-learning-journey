@@ -31,11 +31,11 @@ NUMBERS_FILE = FILES_DIR / "numbers.txt"
 def write_and_append():
     # Without "with", we must remember to call close() ourselves
     file = open(DEMO_FILE, "w")
-    file.write("I want to learn Python\n")
+    file.write("Line 1: written in 'w' mode (the file is created or emptied first)\n")
     file.close()
 
     file = open(DEMO_FILE, "a")
-    file.write("I want to learn JavaScript\n")
+    file.write("Line 2: added in 'a' mode (appended to the end)\n")
     file.close()
 
 
@@ -108,7 +108,7 @@ def find_line_number(path, word):
 def count_even_numbers(path):
     """Count the even numbers in a file of comma-separated numbers."""
     with open(path, "r") as file:
-        numbers = [int(value) for value in file.read().split(",")]
+        numbers = [int(value) for value in file.read().strip().split(",")]
 
     evens = [number for number in numbers if number % 2 == 0]
     print("Even numbers:", evens)
@@ -130,7 +130,7 @@ def main():
     print("Contains 'learning':", contains_word(PRACTICE_FILE, "learning"))
     print("'python' first appears on line:", find_line_number(PRACTICE_FILE, "python"))
 
-    NUMBERS_FILE.write_text("12,3,45,56,78,97")
+    NUMBERS_FILE.write_text("12,3,45,56,78,97\n")
     print("How many even numbers:", count_even_numbers(NUMBERS_FILE))
 
 
