@@ -11,6 +11,7 @@ My notes and practice code as I learn Python, one lecture at a time.
 | 5 | [Loops](python/lecture_05_loops.py) | while, for, break / continue, for-else, range, sum and factorial |
 | 6 | [Functions and Recursion](python/lecture_06_function_recursion.py) | def, return, default parameters, built-in functions, recursion, factorial |
 | 7 | [File Input / Output](python/lecture_07_file_io.py) | open / close, read / readline, file modes, with, os.remove, find and replace in files |
+| 8 | [Object-Oriented Programming](python/lecture_08_oop.py) | Classes, objects, __init__ and self, class vs object attributes, methods, static methods |
 
 ## Run a lecture
 
